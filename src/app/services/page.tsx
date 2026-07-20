@@ -33,8 +33,9 @@ export default function NovelsPage() {
               
               <div className="flex justify-between items-start mb-2">
                 <span className="text-[10px] font-mono text-[#3E2723]/50">{n.id}</span>
+                {/* Fixed: n.genre ko n.category se badal diya hai */}
                 <span className="px-3 py-1 bg-[#E8A0BF]/30 text-[#B85C7C] text-[10px] sm:text-xs font-semibold rounded-full border border-[#E8A0BF]/50 shadow-inner">
-                  {n.genre}
+                  {n.category}
                 </span>
               </div>
               <h3 className="text-lg sm:text-2xl font-serif font-bold text-[#3E2723] mb-0.5">{n.title}</h3>
